@@ -26,6 +26,8 @@
 <img width="1679" alt="image" src="https://user-images.githubusercontent.com/3375858/190613439-4a66e384-6850-4897-8e46-2645281fd89d.png">
 9.按照微软操作文档的说明，首先要将【资源组】先进行迁移（确定迁移的资源状态为「准备挂起」）
 <img width="1679" alt="image" src="https://user-images.githubusercontent.com/3375858/190613997-ba119199-3226-4e75-802f-d59bb1df273f.png">
+10.当迁移的资源状态为「启动挂起」后，选择资源并点击【启动移动】
+<img width="1679" alt="image" src="https://user-images.githubusercontent.com/3375858/190614555-1ab87c74-f616-4d78-ab64-a4fd701f537f.png">
 
 
 
