@@ -28,6 +28,8 @@
 <img width="1679" alt="image" src="https://user-images.githubusercontent.com/3375858/190613997-ba119199-3226-4e75-802f-d59bb1df273f.png">
 10.当迁移的资源状态为「启动挂起」后，选择资源并点击【启动移动】
 <img width="1679" alt="image" src="https://user-images.githubusercontent.com/3375858/190614555-1ab87c74-f616-4d78-ab64-a4fd701f537f.png">
+11.当迁移的资源状态为「提交挂起」后，选择资源并点击【提交移动】（如果想放弃操作，点击【放弃提交】即可）
+<img width="1679" alt="image" src="https://user-images.githubusercontent.com/3375858/190615053-921de43c-ed58-4cb9-a069-b344eea3f010.png">
 
 
 
