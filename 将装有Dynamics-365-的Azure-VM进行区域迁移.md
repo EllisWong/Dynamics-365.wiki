@@ -30,6 +30,11 @@
 <img width="1679" alt="image" src="https://user-images.githubusercontent.com/3375858/190614555-1ab87c74-f616-4d78-ab64-a4fd701f537f.png">
 11.当迁移的资源状态为「提交挂起」后，选择资源并点击【提交移动】（如果想放弃操作，点击【放弃提交】即可）
 <img width="1679" alt="image" src="https://user-images.githubusercontent.com/3375858/190615053-921de43c-ed58-4cb9-a069-b344eea3f010.png">
+12.删除资源（建议确保所有资源在目标区域运行正常后才删除）
+<img width="1678" alt="image" src="https://user-images.githubusercontent.com/3375858/190615580-385c80b4-f60e-48ff-9374-92a54b8fabb5.png">
+13.重复步骤9-12，将剩余的资源一并迁移
+<img width="1678" alt="image" src="https://user-images.githubusercontent.com/3375858/190615894-4de1a44b-ac55-4662-b178-05ed1601eaf5.png">
+
 
 
 
